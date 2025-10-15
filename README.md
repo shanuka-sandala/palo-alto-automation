@@ -15,3 +15,8 @@ This tool helps retrieve the running configuration XML file from Palo Alto Firew
 Versions:
 - 1.0.0 – Uses hardcoded credentials, allowing the .exe tool to be shared with other parties when a separate API user account is configured on the Palo Alto Firewall.
 - 1.1.0 – Prompts for a username and password to take configuration backups. This version can be shared when no dedicated API account is configured.
+
+
+# Modified
+- 2025/10/15
+- Auto Saved
